@@ -1,7 +1,8 @@
 ### Hi, I'm Fred 👋
-I'm a Senior JavaScript / React Developer.  I particularly excel at prototyping products and getting early versions to customers for feedback.
 
-My specialties are developer and productivity tooling.
+I'm a Developer Experience Software Engineer specializing in applied AI for full-stack product and developer tooling (JavaScript, TypeScript, React, and Python).
+
+For more, see my [LinkedIn](https://www.linkedin.com/in/frederickpukay/).
 <!--
 **FVPukay/FVPukay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
