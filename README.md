@@ -1,8 +1,6 @@
 ### Hi, I'm Fred 👋
 
-I'm a Developer Experience Software Engineer specializing in applied AI for full-stack product and developer tooling (JavaScript, TypeScript, React, and Python).
-
-For more, see my [LinkedIn](https://www.linkedin.com/in/frederickpukay/).
+I'm a developer support engineer. I debug, root cause, and build the tooling that supports the developer experience.
 <!--
 **FVPukay/FVPukay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
